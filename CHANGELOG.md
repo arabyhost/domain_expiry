@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 - 2026-12-26
+## 1.0.0 - 2026-12-29
 
 - A list of domains for each person, with the date from the domain's own registry.
 - Notifications 30, 14, 7 and 1 days before the end, and one when a domain has expired.
